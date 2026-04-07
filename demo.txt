@@ -1,0 +1,18 @@
+Test in Postman
+
+✅ Register
+POST http://localhost:3000/api/v1/register
+{
+  "username": "admin1",
+  "password": "123456",
+  "role": "ADMIN"
+}
+
+✅ Login
+POST http://localhost:3000/api/v1/login
+✅ Access Admin (Protected)
+GET http://localhost:3000/api/v1/admin-dashboard
+
+Headers:
+
+Authorization: Bearer YOUR_TOKEN
